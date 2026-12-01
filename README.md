@@ -15,4 +15,4 @@ An emerald-and-gold mobile-first digital wedding Valima reception invitation.
 - `script.js` — Scroll reveal observer, live countdown timer, and background music toggle
 - `assets/mh-crest.png` — Transparent gold MH monogram crest
 - `assets/damask-bg.svg` — Seamless embossed emerald damask background pattern
-- `assets/wedding-flute.wav` — Looping instrumental flute & pad track
+- `assets/canon_two_harps.mp3` — Background wedding melody (*Canon in D for Two Harps* by Kevin MacLeod, incompetech.com, licensed under CC BY 4.0)
