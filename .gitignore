@@ -1,0 +1,5 @@
+# Raw uploaded reference files (not needed on live site)
+assets/mh-crest-raw.jpg
+assets/reference-card.jpg
+.DS_Store
+Thumbs.db
