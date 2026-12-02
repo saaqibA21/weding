@@ -721,8 +721,9 @@ body {
 
 .dua-arabic {
   font-family: var(--font-arabic);
-  font-size: clamp(18px, 4.7vw, 22px);
+  font-size: clamp(15px, 4.1vw, 18.5px);
   line-height: 1.75;
+  white-space: nowrap;
   color: var(--gold-light);
   margin-bottom: 10px;
 }
