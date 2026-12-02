@@ -516,9 +516,9 @@ body {
 
 .compliments-intro {
   font-family: var(--font-body);
-  font-size: clamp(14px, 3.4vw, 15.5px);
+  font-size: clamp(19px, 4.8vw, 23px);
   color: var(--emerald-deep);
-  margin-bottom: 6px;
+  margin-bottom: 8px;
 }
 
 .compliments-names {
