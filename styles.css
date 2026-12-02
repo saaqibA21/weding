@@ -335,7 +335,8 @@ body {
 .section-display-title {
   font-family: var(--font-display);
   font-weight: 600;
-  font-size: clamp(20px, 5vw, 24px);
+  font-size: clamp(19px, 4.8vw, 23px);
+  line-height: 1.4;
   letter-spacing: 2.2px;
   color: var(--emerald-deep);
   margin-bottom: 18px;

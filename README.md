@@ -3,8 +3,8 @@
 An emerald-and-gold mobile-first digital wedding Valima reception invitation.
 
 ## Event Details
-- **Occasion:** Wedding Valima Reception of **Dr. Mohamed Rifaath** (`BDS`) & **حافظة Humairah** (`B.Sc`, D/o. A. M. Thoufeeq)
-- **Hosted by:** Mr. & Mrs. M. Ahamed & Family
+- **Occasion:** Valima Reception of **Dr. Mohamed Rifaath** (`BDS`) & **حافظة Humairah** (`B.Sc`, D/o. A. M. Thoufeeq)
+- **Hosted by:** M. Ahamed & Family
 - **Date:** Saturday, 12th December 2026 (`3 Rajab 1448H`)
 - **Time:** 7:00 PM onwards
 - **Venue:** SIET Sports Pavilion, Teynampet, Chennai
